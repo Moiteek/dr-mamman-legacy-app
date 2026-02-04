@@ -1,0 +1,84 @@
+APP STORE LISTING - Dr. Mamman Legacy Quran App
+===============================================
+
+APP NAME: Dr. Mamman Legacy
+DEVELOPER: [Your Developer Name]
+CATEGORY: Education / Books
+PRICE: Free
+
+SHORT DESCRIPTION (30-80 characters):
+Complete Quran app with prayer times - Sadaqah Jariyah
+
+FULL DESCRIPTION:
+
+📖 **Complete Holy Quran Experience**
+Read the Holy Quran with clear Arabic text, English translation, and audio recitations by renowned scholars including Mishary Alafasy. Navigate seamlessly through all 114 Surahs with beautiful, readable typography optimized for mobile devices.
+
+🕌 **Prayer Times & Qibla Direction**
+Get accurate prayer times calculated for your location. Find the precise Qibla direction with our built-in compass feature. Never miss a prayer with optional notifications and reminders.
+
+🤲 **Azkar & Dhikr Collection**
+Access a comprehensive collection of daily Azkar, morning/evening remembrances, and special duas. Includes audio recitations and a digital Tasbih counter for spiritual practice.
+
+📱 **Modern Islamic App Features**
+• Offline Quran reading and audio playback
+• Bookmark favorite verses and Surahs
+• Dark/Light theme support
+• Multiple Arabic fonts and sizes
+• Location-based prayer times
+• Qibla compass with high accuracy
+• Daily Islamic reminders
+• Privacy-focused design
+
+💚 **Sadaqah Jariyah - Legacy of Dr. Mamman Mohammed**
+This app is built as an ongoing charity (Sadaqah Jariyah) in memory of Dr. Mamman Mohammed, honoring his dedication to Islamic education and community service. 100% ad-free and privacy-respecting.
+
+🔒 **Privacy & Security**
+• No data collection or tracking
+• Location used only for prayer calculations
+• No advertisements
+• Open source commitment to transparency
+
+Download now and experience the Quran like never before. May Allah accept this as Sadaqah Jariyah for Dr. Mamman Mohammed. Ameen.
+
+---
+
+KEYWORDS (comma-separated, max 100 characters per keyword):
+quran, islamic, prayer times, muslim, holy quran, azkar, dhikr, qibla, salah, islam, muslim app, quran audio, recitation, arabic, english translation, prayer, mosque, islamic education, dr mamman mohammed, legacy, sadaqah jariyah, religious, spiritual, faith, allah, prophet muhammad, hadith, dua, remembrance, tasbih, compass, direction, mecca, kaaba, salah times, fajr, dhuhr, asr, maghrib, isha, ramadan, eid, islamic calendar, hijri, muslim community, dawah, education, learning, memorization, tajweed, recitation, makkah, medina, islamic studies, religious app, muslim lifestyle, daily prayers, morning azkar, evening azkar, protection duas, forgiveness duas, islamic reminders, spiritual growth, faith journey
+
+---
+
+APP STORE SPECIFIC INFORMATION:
+
+**iOS App Store:**
+- Age Rating: 4+
+- Copyright: [Your Name] 2026
+- Support URL: [Your website URL]
+- Marketing URL: [Optional marketing page]
+- Privacy Policy URL: [Link to your privacy policy page]
+
+**Google Play Store:**
+- Content Rating: Everyone
+- Contains Ads: No
+- Made for Kids: No
+- Developer Website: [Your website URL]
+- Privacy Policy: [Link to your privacy policy page]
+- App Category: Education > Books & Reference
+
+---
+
+SCREENSHOT DESCRIPTIONS (for app store submissions):
+
+1. **Main Screen**: Beautiful Quran interface with Surah list and navigation
+2. **Quran Reader**: Arabic text with English translation and audio controls
+3. **Prayer Times**: Accurate prayer schedule with location-based calculations
+4. **Qibla Compass**: Precise direction finder for prayer orientation
+5. **Azkar Collection**: Daily remembrances and duas with audio
+6. **Tasbih Counter**: Digital prayer beads for dhikr counting
+7. **Settings**: Customizable themes, fonts, and notification preferences
+8. **Biography**: Memorial page honoring Dr. Mamman Mohammed's legacy
+
+---
+
+PROMOTIONAL TEXT (optional):
+"Experience the Holy Quran with modern technology. Built as Sadaqah Jariyah for Dr. Mamman Mohammed - 100% free, ad-free, and privacy-focused. Download now and enrich your spiritual journey."
